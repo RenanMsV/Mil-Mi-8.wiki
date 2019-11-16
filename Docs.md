@@ -49,7 +49,7 @@ No images from here are used in textures, they are used just for comparison and 
 ![img](./doc-images/mil-mi-8-interior.jpg)
 
 `A 3D model of the Mil-Mi-8T showing its cargo doors and seats layout` - by [sketchfab.com](https://skfb.ly/6O7JG)
-![img](./doc-images/mi-8-back.png)
+![img](./doc-images/mi-8-back.PNG)
 
 `A 3D model of the Mil-Mi-8T showing its left cargo door` - by [sketchfab.com](https://skfb.ly/6O7JG)
-![img](./doc-images/mi-8-back2.png)
+![img](./doc-images/mi-8-back2.PNG)
